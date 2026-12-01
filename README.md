@@ -1,132 +1,115 @@
-[![AV Parfums Logo](av-parfums-logo.png)](https://avparfums.com)
+<div align="center">
+
+<img src="logo.png" alt="AV Parfums Logo" width="140" />
 
 # AV Parfums
 
-**Authentic fragrances in Pakistan — delivered to your city.**
+**Find your signature scent.**
 
-An e-commerce perfume store with a full storefront, admin panel, and order management. Live at **[avparfums.com](https://avparfums.com)**.
+Authentic perfumes for men, women and everyone in between — delivered across Pakistan.
 
-[![Live Site](https://img.shields.io/badge/Live-avparfums.com-gold?style=for-the-badge&logo=googlechrome&logoColor=white)](https://avparfums.com)
-[![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org)
-[![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind-3-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
-[![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com)
+[![Live Site](https://img.shields.io/badge/Live-avparfums.com-D4AF37?style=for-the-badge&logo=googlechrome&logoColor=white)](https://avparfums.com)
+
+</div>
 
 ---
 
 ## What is AV Parfums?
 
-AV Parfums is an online fragrance destination by Auremont Ventures, serving customers across Pakistan. Think of it as a complete perfume shop on the internet:
+Imagine walking into a perfume shop where every bottle is real, every price is clear, and the delivery arrives at your door anywhere in Pakistan. That is AV Parfums — a full online perfume store.
 
-- Browse **men, women, unisex, branded, clone and sport** fragrances.
-- Add to bag, apply coupon codes, and checkout with **Cash on Delivery or Bank Transfer**.
-- Track your order, manage your account, and reach support on WhatsApp.
-- Admin panel to manage products, orders, enquiries, coupons, reviews, analytics and more.
+- You browse fragrances by category: **Men, Women, Unisex, Branded, Clone and Sport**.
+- You add your favourites to the bag, apply a coupon code if you have one, and order.
+- You pay the way you like: **Cash on Delivery or Bank Transfer**.
+- After ordering, you can **track exactly where your parcel is** — no guessing, no calling around.
 
-**In one line:** shop authentic scents, pay your way, track everything.
+**In one line:** browse real perfumes, order in minutes, pay on delivery, track till it reaches you.
 
-## Features
+## Who is it for?
 
-- **Storefront** - Home, shop/category/search listings, product detail, cart, checkout, order confirmation and order tracking.
-- **Account** - Profile, order history, password change and notifications.
-- **Admin panel** - Products, orders, enquiries, coupons, students, collaboration, sale, reviews, analytics and bank payments (at `/av-control-9x4k2m7p`).
-- **Checkout** - COD / Bank Transfer, coupon validation and stock decrement on order placement.
-- **Public forms** - Student offer (`/student-offer`), creator & PR collaboration (`/collabration`) with EN/اردو support.
-- **Urdu (i18n)** - Language switcher `EN | اردو` across the storefront.
-- **Contact form** - Saves enquiries to the database for admin review.
+- **Perfume lovers** who want branded and original scents without hunting through markets.
+- **Students and young buyers** looking for affordable clone fragrances that smell premium.
+- **Gift shoppers** who need something special for birthdays, weddings and events.
+- **Anyone in Pakistan** who wants honest prices in PKR and delivery to their city.
+
+If you have ever wondered "is this perfume real?" while shopping online, AV Parfums is for you.
+
+## What can it do?
+
+- **Shop by category** - Filter fragrances for men, women, unisex, branded originals, affordable clones and sport scents — so you find the right bottle fast.
+- **Search and discover** - Search by name, browse new arrivals, best sellers, sale items and the lookbook for inspiration.
+- **Easy cart and checkout** - Add to bag, review your order, apply a coupon, choose Cash on Delivery or Bank Transfer, and place the order in under a minute.
+- **Order tracking** - Enter your order number and email anytime to see exactly where your order is.
+- **Student offer** - Special student pricing — verify once, save on every order.
+- **Wishlist and loyalty** - Save fragrances you love, earn loyalty points and unlock gift rewards.
+- **Account and order history** - One place for your profile, past orders, passwords and notifications.
+- **Help centre and FAQ** - Clear answers on delivery, returns, payments and authenticity — plus WhatsApp support if you get stuck.
+- **Urdu and English** - The whole store works in English or Urdu with one tap — read it in the language you are comfortable with.
+
+## How it works
+
+1. **Browse** - Open the store, pick a category or search for a scent you like.
+2. **Add to bag** - Choose your fragrance, add it to the bag, and head to checkout.
+3. **Order** - Enter your details, pick Cash on Delivery or Bank Transfer, and confirm.
+4. **Track** - Use your order number and email on the Track Order page any time.
+5. **Enjoy** - Your perfume arrives at your door. Changed your mind? You have a 10-day exchange window.
+
+## Why people pick AV Parfums
+
+- **Real products, clear prices** - What you see in PKR is what you pay. No surprises at checkout.
+- **Cash on Delivery** - Pay only when the parcel is in your hands. Bank Transfer also available.
+- **10-day exchange** - Not the scent you expected? Exchange it within 10 days.
+- **Delivery across Pakistan** - Shipping to your city with tracking the whole way.
+- **Student pricing** - Verified students get their own special rates.
+- **WhatsApp support** - Real humans answer availability and order questions quickly.
+- **Built-in trust** - Reviews from real buyers, transparent policies and a clear returns process.
 
 ## Screenshots
 
 ### Homepage
-
 ![Homepage](screenshots/home.png)
 
 ### Shop
-
 ![Shop](screenshots/shop.png)
 
 ### Offers
-
 ![Offers](screenshots/offers.png)
 
 ### Best sellers
-
 ![Best sellers](screenshots/best-sellers.png)
 
 ### New arrivals
-
 ![New arrivals](screenshots/new-arrivals.png)
 
 ### Lookbook
-
 ![Lookbook](screenshots/lookbook.png)
 
 ### About
-
 ![About](screenshots/about.png)
 
 ### Contact
-
 ![Contact](screenshots/contact.png)
 
 ### FAQ
-
 ![FAQ](screenshots/faq.png)
 
 ### Help
-
 ![Help](screenshots/help.png)
 
 ### Track order
-
 ![Track order](screenshots/track-order.png)
 
 ### Cart
-
 ![Cart](screenshots/cart.png)
 
 ### Wishlist
-
 ![Wishlist](screenshots/wishlist.png)
 
 ### Login
-
 ![Login](screenshots/login.png)
 
 ### Register
-
 ![Register](screenshots/register.png)
-
-## Tech Stack
-
-| Layer | Technology |
-| --- | --- |
-| Frontend | Next.js 15 (App Router), React 18, TypeScript, Tailwind CSS |
-| Backend | Next.js API routes (single Node process) |
-| Database | MySQL (`mysql2`) |
-| Auth | NextAuth |
-| State | Zustand |
-| Animation | CSS / Tailwind transitions |
-| Deployment | Hostinger (Linux) |
-
-## Quick start
-
-```bash
-npm install
-npm run dev
-```
-
-Open `http://localhost:3000`.
-
-| Command | What it does |
-| --- | --- |
-| `npm run dev` | Start development server |
-| `npm run build` | Create production build |
-| `npm run start` | Run production server |
-| `npm run lint` | Run ESLint |
-
-> `.env` with database and auth credentials is required and must never be committed.
 
 ## Live
 
@@ -134,4 +117,8 @@ Open `http://localhost:3000`.
 
 ---
 
-Built with care by [Shouraim](https://github.com/shouraimx)
+<div align="center">
+
+Built with care from Pakistan
+
+</div>
